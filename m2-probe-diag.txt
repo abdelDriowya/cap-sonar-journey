@@ -1,0 +1,4 @@
+diag=net vars=http_proxy,HTTP_PROXY,https_proxy,HTTPS_PROXY,no_proxy,NO_PROXY egress=unresolved default_routes=0 nameservers=10.40.0.2 curl=present
+diag=probe a=204/ok d=403/http-envoy s=403/http-plaintext t=401/http-other o=200/ok
+diag=direct da=000/resolve dd=000/resolve di=000/unreachable rn=fail ra=ok
+diag=user uid=1000 gid=1000 puid=1000 secrets=ro runcap=ro docker=nodaemon compose=absent
